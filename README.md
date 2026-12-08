@@ -120,7 +120,6 @@ of default cases, but its predictions still have limitations.
 - `reports/figures/` — EDA visualizations
 - `reports/metrics/` — Evaluation metrics and experiment results
 - `reports/final/` — Final project reports
-- `notebooks/` — Jupyter notebooks
 - `tests/` — Project tests
 
 ## 10. Technologies
